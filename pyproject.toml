@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qserve"
+version = "0.1.0"
+description = "Share a folder over your LAN with a QR code your phone can scan."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["qrcode>=7.0"]
+keywords = ["lan", "file-sharing", "qr", "http", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+]
+
+[project.scripts]
+qserve = "qserve:main"
+
+[tool.setuptools]
+py-modules = ["qserve"]
